@@ -1,0 +1,772 @@
+<?xml version="1.0" ?>
+<pnml>
+  <net id="net_FAIR_PM0_TECH2" type="http://www.pnml.org/version-2009/grammar/ptnet">
+    <name>
+      <text>Fair (oldest-down) dispatch, PM off, 2 tech</text>
+    </name>
+    <page id="page_1">
+      <place id="p_Order">
+        <name>
+          <text>Order</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_Queue_A">
+        <name>
+          <text>Queue A</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_Machine_1">
+        <name>
+          <text>Machine 1</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_Part_A_done">
+        <name>
+          <text>Part A done</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_Queue_B">
+        <name>
+          <text>Queue B</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_Machine_2">
+        <name>
+          <text>Machine 2</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_Part_B_done">
+        <name>
+          <text>Part B done</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_Assembly_machine">
+        <name>
+          <text>Assembly machine</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_Finished">
+        <name>
+          <text>Finished</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_M1_Up">
+        <name>
+          <text>M1 Up</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="p_M1_Down">
+        <name>
+          <text>M1 Down</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_M2_Up">
+        <name>
+          <text>M2 Up</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="p_M2_Down">
+        <name>
+          <text>M2 Down</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_Asm_Up">
+        <name>
+          <text>Asm Up</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="p_Asm_Down">
+        <name>
+          <text>Asm Down</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_TECH">
+        <name>
+          <text>TECH</text>
+        </name>
+        <initialMarking>
+          <text>2</text>
+        </initialMarking>
+      </place>
+      <place id="p_M1_Repairing">
+        <name>
+          <text>M1 Repairing</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_M2_Repairing">
+        <name>
+          <text>M2 Repairing</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_Asm_Repairing">
+        <name>
+          <text>Asm Repairing</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_Asm_PM_Request">
+        <name>
+          <text>Asm PM Request</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <place id="p_Asm_PM">
+        <name>
+          <text>Asm PM</text>
+        </name>
+        <initialMarking>
+          <text>0</text>
+        </initialMarking>
+      </place>
+      <transition id="t_Order_arrival">
+        <name>
+          <text>Order arrival</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>T</transitionType>
+          <distribution>{&quot;expon&quot;: {&quot;a&quot;: 0.0, &quot;b&quot;: 3.0, &quot;c&quot;: 0.0, &quot;d&quot;: 0.0}}</distribution>
+        </toolspecific>
+      </transition>
+      <transition id="t_Split_order">
+        <name>
+          <text>Split order</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>I</transitionType>
+          <weight>1.0</weight>
+        </toolspecific>
+      </transition>
+      <transition id="t_Approach_Machine_1">
+        <name>
+          <text>Approach Machine 1</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>I</transitionType>
+          <weight>1.0</weight>
+        </toolspecific>
+      </transition>
+      <transition id="t_Service_Machine_1">
+        <name>
+          <text>Service Machine 1</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>T</transitionType>
+          <distribution>{&quot;expon&quot;: {&quot;a&quot;: 0.0, &quot;b&quot;: 1.0, &quot;c&quot;: 0.0, &quot;d&quot;: 0.0}}</distribution>
+        </toolspecific>
+      </transition>
+      <transition id="t_Approach_Machine_2">
+        <name>
+          <text>Approach Machine 2</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>I</transitionType>
+          <weight>1.0</weight>
+        </toolspecific>
+      </transition>
+      <transition id="t_Service_Machine_2">
+        <name>
+          <text>Service Machine 2</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>T</transitionType>
+          <distribution>{&quot;expon&quot;: {&quot;a&quot;: 0.0, &quot;b&quot;: 1.0, &quot;c&quot;: 0.0, &quot;d&quot;: 0.0}}</distribution>
+        </toolspecific>
+      </transition>
+      <transition id="t_Approach_Assembly__needs_A_and_B">
+        <name>
+          <text>Approach Assembly (needs A and B)</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>I</transitionType>
+          <weight>1.0</weight>
+        </toolspecific>
+      </transition>
+      <transition id="t_Assemble__A___B">
+        <name>
+          <text>Assemble (A + B)</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>T</transitionType>
+          <distribution>{&quot;expon&quot;: {&quot;a&quot;: 0.0, &quot;b&quot;: 1.0, &quot;c&quot;: 0.0, &quot;d&quot;: 0.0}}</distribution>
+        </toolspecific>
+      </transition>
+      <transition id="t_Fail_M1">
+        <name>
+          <text>Fail M1</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>T</transitionType>
+          <distribution>{&quot;expon&quot;: {&quot;a&quot;: 0.0, &quot;b&quot;: 100.0, &quot;c&quot;: 0.0, &quot;d&quot;: 0.0}}</distribution>
+        </toolspecific>
+      </transition>
+      <transition id="t_Fail_M2">
+        <name>
+          <text>Fail M2</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>T</transitionType>
+          <distribution>{&quot;expon&quot;: {&quot;a&quot;: 0.0, &quot;b&quot;: 100.0, &quot;c&quot;: 0.0, &quot;d&quot;: 0.0}}</distribution>
+        </toolspecific>
+      </transition>
+      <transition id="t_Fail_Asm">
+        <name>
+          <text>Fail Asm</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>T</transitionType>
+          <distribution>{&quot;expon&quot;: {&quot;a&quot;: 0.0, &quot;b&quot;: 120.0, &quot;c&quot;: 0.0, &quot;d&quot;: 0.0}}</distribution>
+        </toolspecific>
+      </transition>
+      <transition id="t_Dispatch_M1">
+        <name>
+          <text>Dispatch M1</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>I</transitionType>
+          <weight>1.0</weight>
+        </toolspecific>
+      </transition>
+      <transition id="t_Dispatch_M2">
+        <name>
+          <text>Dispatch M2</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>I</transitionType>
+          <weight>1.0</weight>
+        </toolspecific>
+      </transition>
+      <transition id="t_Dispatch_Asm">
+        <name>
+          <text>Dispatch Asm</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>I</transitionType>
+          <weight>1.0</weight>
+        </toolspecific>
+      </transition>
+      <transition id="t_Repair_M1">
+        <name>
+          <text>Repair M1</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>T</transitionType>
+          <distribution>{&quot;expon&quot;: {&quot;a&quot;: 0.0, &quot;b&quot;: 10.0, &quot;c&quot;: 0.0, &quot;d&quot;: 0.0}}</distribution>
+        </toolspecific>
+      </transition>
+      <transition id="t_Repair_M2">
+        <name>
+          <text>Repair M2</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>T</transitionType>
+          <distribution>{&quot;expon&quot;: {&quot;a&quot;: 0.0, &quot;b&quot;: 10.0, &quot;c&quot;: 0.0, &quot;d&quot;: 0.0}}</distribution>
+        </toolspecific>
+      </transition>
+      <transition id="t_Repair_Asm">
+        <name>
+          <text>Repair Asm</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>T</transitionType>
+          <distribution>{&quot;expon&quot;: {&quot;a&quot;: 0.0, &quot;b&quot;: 12.0, &quot;c&quot;: 0.0, &quot;d&quot;: 0.0}}</distribution>
+        </toolspecific>
+      </transition>
+      <transition id="t_PM_due_Asm">
+        <name>
+          <text>PM due Asm</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>T</transitionType>
+          <distribution>{&quot;det&quot;: {&quot;a&quot;: 169.0, &quot;b&quot;: 0.0, &quot;c&quot;: 0.0, &quot;d&quot;: 0.0}}</distribution>
+        </toolspecific>
+      </transition>
+      <transition id="t_Start_PM_Asm">
+        <name>
+          <text>Start PM Asm</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>I</transitionType>
+          <weight>1.0</weight>
+        </toolspecific>
+      </transition>
+      <transition id="t_PM_done_Asm">
+        <name>
+          <text>PM done Asm</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>T</transitionType>
+          <distribution>{&quot;det&quot;: {&quot;a&quot;: 1.0, &quot;b&quot;: 0.0, &quot;c&quot;: 0.0, &quot;d&quot;: 0.0}}</distribution>
+        </toolspecific>
+      </transition>
+      <transition id="t_Call-in_tech_arrives">
+        <name>
+          <text>Call-in tech arrives</text>
+        </name>
+        <toolspecific tool="PySPN" version="1.0">
+          <transitionType>T</transitionType>
+          <distribution>{&quot;det&quot;: {&quot;a&quot;: 169.0, &quot;b&quot;: 0.0, &quot;c&quot;: 0.0, &quot;d&quot;: 0.0}}</distribution>
+        </toolspecific>
+      </transition>
+      <arc id="arc_1" source="t_Order_arrival" target="p_Order">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_2" source="p_Order" target="t_Split_order">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_3" source="t_Split_order" target="p_Queue_A">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_4" source="t_Split_order" target="p_Queue_B">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_5" source="p_Queue_A" target="t_Approach_Machine_1">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_6" source="t_Approach_Machine_1" target="p_Machine_1">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_7" source="p_Machine_1" target="t_Approach_Machine_1">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_8" source="p_Machine_1" target="t_Service_Machine_1">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_9" source="t_Service_Machine_1" target="p_Part_A_done">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_10" source="p_M1_Down" target="t_Service_Machine_1">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_11" source="p_M1_Repairing" target="t_Service_Machine_1">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_12" source="p_Queue_B" target="t_Approach_Machine_2">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_13" source="t_Approach_Machine_2" target="p_Machine_2">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_14" source="p_Machine_2" target="t_Approach_Machine_2">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_15" source="p_Machine_2" target="t_Service_Machine_2">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_16" source="t_Service_Machine_2" target="p_Part_B_done">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_17" source="p_M2_Down" target="t_Service_Machine_2">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_18" source="p_M2_Repairing" target="t_Service_Machine_2">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_19" source="p_Part_A_done" target="t_Approach_Assembly__needs_A_and_B">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_20" source="p_Part_B_done" target="t_Approach_Assembly__needs_A_and_B">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_21" source="t_Approach_Assembly__needs_A_and_B" target="p_Assembly_machine">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_22" source="p_Assembly_machine" target="t_Approach_Assembly__needs_A_and_B">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_23" source="p_Asm_Down" target="t_Approach_Assembly__needs_A_and_B">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_24" source="p_Asm_Repairing" target="t_Approach_Assembly__needs_A_and_B">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_25" source="p_Asm_PM" target="t_Approach_Assembly__needs_A_and_B">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_26" source="p_Assembly_machine" target="t_Assemble__A___B">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_27" source="t_Assemble__A___B" target="p_Finished">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_28" source="p_Asm_Down" target="t_Assemble__A___B">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_29" source="p_Asm_Repairing" target="t_Assemble__A___B">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_30" source="p_Asm_PM" target="t_Assemble__A___B">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_31" source="p_M1_Up" target="t_Fail_M1">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_32" source="t_Fail_M1" target="p_M1_Down">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_33" source="p_Machine_1" target="t_Fail_M1">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_34" source="p_M2_Up" target="t_Fail_M2">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_35" source="t_Fail_M2" target="p_M2_Down">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_36" source="p_Machine_2" target="t_Fail_M2">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_37" source="p_Asm_Up" target="t_Fail_Asm">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_38" source="t_Fail_Asm" target="p_Asm_Down">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_39" source="p_Assembly_machine" target="t_Fail_Asm">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_40" source="p_M1_Down" target="t_Dispatch_M1">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_41" source="p_TECH" target="t_Dispatch_M1">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_42" source="t_Dispatch_M1" target="p_M1_Repairing">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_43" source="p_M2_Down" target="t_Dispatch_M2">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_44" source="p_TECH" target="t_Dispatch_M2">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_45" source="t_Dispatch_M2" target="p_M2_Repairing">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_46" source="p_Asm_Down" target="t_Dispatch_Asm">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_47" source="p_TECH" target="t_Dispatch_Asm">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_48" source="t_Dispatch_Asm" target="p_Asm_Repairing">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_49" source="p_M1_Repairing" target="t_Repair_M1">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_50" source="t_Repair_M1" target="p_M1_Up">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_51" source="t_Repair_M1" target="p_TECH">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_52" source="p_M2_Repairing" target="t_Repair_M2">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_53" source="t_Repair_M2" target="p_M2_Up">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_54" source="t_Repair_M2" target="p_TECH">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_55" source="p_Asm_Repairing" target="t_Repair_Asm">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_56" source="t_Repair_Asm" target="p_Asm_Up">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_57" source="t_Repair_Asm" target="p_TECH">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_58" source="t_PM_due_Asm" target="p_Asm_PM_Request">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_59" source="p_Asm_PM_Request" target="t_Start_PM_Asm">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_60" source="p_Asm_Up" target="t_Start_PM_Asm">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_61" source="p_TECH" target="t_Start_PM_Asm">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_62" source="t_Start_PM_Asm" target="p_Asm_PM">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_63" source="p_Assembly_machine" target="t_Start_PM_Asm">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>inhibitor</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_64" source="p_Asm_PM" target="t_PM_done_Asm">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>input</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_65" source="t_PM_done_Asm" target="p_Asm_Up">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_66" source="t_PM_done_Asm" target="p_TECH">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+      <arc id="arc_67" source="t_Call-in_tech_arrives" target="p_TECH">
+        <toolspecific tool="PySPN" version="1.0">
+          <arcType>output</arcType>
+          <multiplicity>1</multiplicity>
+        </toolspecific>
+      </arc>
+    </page>
+    <toolspecific tool="PySPN" version="1.0">
+      <metadata>{&quot;candidate&quot;: &quot;FAIR_PM0_TECH2&quot;, &quot;candidate_label&quot;: &quot;Fair (oldest-down) dispatch, PM off, 2 tech&quot;, &quot;config&quot;: {&quot;horizon_hours&quot;: 168.0, &quot;expon_param&quot;: &quot;mean&quot;, &quot;order_interarrival_mean&quot;: 3.0, &quot;m1_service_mean&quot;: 1.0, &quot;m2_service_mean&quot;: 1.0, &quot;asm_service_mean&quot;: 1.0, &quot;m1_mttf&quot;: 100.0, &quot;m2_mttf&quot;: 100.0, &quot;asm_mttf&quot;: 120.0, &quot;m1_mttr&quot;: 10.0, &quot;m2_mttr&quot;: 10.0, &quot;asm_mttr&quot;: 12.0, &quot;n_tech&quot;: 2, &quot;repair_policy&quot;: &quot;FAIR&quot;, &quot;FAIL_ONLY_WHEN_IDLE&quot;: true, &quot;pm_enabled&quot;: false, &quot;pm_interval_hours&quot;: 72.0, &quot;pm_duration_hours&quot;: 1.0, &quot;callin_enabled&quot;: false, &quot;callin_delay_hours&quot;: 4.0, &quot;callin_amount&quot;: 1, &quot;candidate_name&quot;: &quot;FAIR_PM0_TECH2&quot;, &quot;candidate_label&quot;: &quot;Fair (oldest-down) dispatch, PM off, 2 tech&quot;}}</metadata>
+    </toolspecific>
+  </net>
+</pnml>

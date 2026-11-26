@@ -1,0 +1,151 @@
+candidate,candidate_label,rep_count,objective_ci_half_width,primary_objective,confidence_level
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",1,0.0,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",2,61423.06431638643,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",3,12250.998159141054,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",4,10653.783585083787,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",5,7879.279486743204,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",6,6610.908322688094,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",7,5392.332381888352,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",8,4534.2649075465415,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",9,3938.617692234908,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",10,3469.2265660956255,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",11,3509.5493730918015,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",12,3387.93836605092,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",13,3524.100809246742,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",14,3235.8537094871253,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",15,3256.435215150658,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",16,3072.348301284295,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",17,2872.51605955402,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",18,2840.986099401118,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",19,2802.344751823166,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",20,2665.3000516103916,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",21,2614.495637457481,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",22,2536.160816018664,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",23,2551.793796166605,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",24,2439.510285736968,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",25,2334.897291668077,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",26,2276.170218513637,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",27,2189.3933139957217,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",28,2123.9031529404883,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",29,2086.9321632484916,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",30,2044.8744000597808,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",31,2051.1159615893466,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",32,2040.1140923167718,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",33,1985.9252008315125,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",34,1933.4298657436493,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",35,1909.83910499403,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",36,1980.8966821880476,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",37,1966.916940676403,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",38,2132.5835148813603,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",39,2083.001124142754,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",40,2042.7420491521007,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",41,2064.4489464792787,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",42,2015.6704110061505,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",43,1973.5306307525025,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",44,2091.6934351498094,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",45,2052.1684698389954,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",46,2030.0192084286455,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",47,2014.4067477458675,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",48,1972.0036286830941,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",49,1953.5807999333242,total_cost,0.95
+M2_FIRST_PM0_TECH2,"M2-first repair dispatch, PM off, 2 tech",50,1923.8918768311487,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",1,0.0,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",2,77994.49653364116,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",3,15249.98413400695,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",4,14258.914812768851,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",5,10606.752277772415,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",6,12816.402059182212,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",7,11046.716672672537,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",8,10023.66494047947,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",9,8694.743326490754,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",10,7656.607426605533,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",11,6843.252639611546,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",12,6597.0395030684485,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",13,6020.831437748013,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",14,5708.575447900726,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",15,5318.827894449445,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",16,4944.724061389854,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",17,4656.599685622299,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",18,4415.356166316589,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",19,4211.396937771977,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",20,4014.753784142704,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",21,3884.9705659513675,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",22,3783.3472915286,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",23,3639.1659091273214,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",24,3629.203465810504,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",25,3526.915786208974,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",26,3409.1744859606224,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",27,3275.5091957612785,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",28,3175.0177425140682,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",29,3097.798317512643,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",30,2992.845226124511,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",31,2921.308863001206,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",32,2831.3447021932006,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",33,2742.291602865731,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",34,2659.3622601987445,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",35,2591.5011117458525,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",36,2516.6514239841454,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",37,2446.860336967369,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",38,2379.407130812404,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",39,2346.0027093951394,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",40,2285.4654431946583,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",41,2228.4207416899844,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",42,2173.0649017212636,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",43,2148.737833400166,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",44,2116.721227096219,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",45,2080.134694107295,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",46,2034.5977054861178,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",47,1991.7998487069563,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",48,1958.7349731545073,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",49,1939.9863723911149,total_cost,0.95
+FAIR_PM1_TECH2,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 2 tech",50,1902.0530001575644,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",1,0.0,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",2,10804.085887388155,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",3,10172.742311283222,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",4,5343.413533972205,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",5,3674.608616754693,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",6,3173.1982715141603,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",7,3729.8815427339796,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",8,3253.9360441735735,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",9,2899.3052593812718,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",10,2693.6015593354678,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",11,2399.8211948247554,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",12,3314.2374094953266,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",13,3234.0772252663483,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",14,3879.2024217037215,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",15,3713.1756034695645,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",16,3563.770196155514,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",17,3370.8983847157724,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",18,3397.789817417506,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",19,3225.9901282202154,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",20,3081.034892309104,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",21,3008.197156175931,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",22,2868.861639010065,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",23,2798.9286923943146,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",24,2676.4504998730117,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",25,2584.844574260591,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",26,2876.085551416145,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",27,2796.6485735538663,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",28,2739.408190868362,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",29,2663.6894519636553,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",30,2622.089456836864,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",31,2647.277411977415,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",32,2622.4087909218506,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",33,2695.4251259461817,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",34,2612.129667737452,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",35,2634.1067705906135,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",36,2628.9618150278075,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",37,2555.2215724333037,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",38,2485.0270562619044,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",39,2424.7721712490165,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",40,2438.6653980889423,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",41,2499.0131376830795,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",42,2444.8987237576075,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",43,2394.892682140544,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",44,2346.284283868652,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",45,2317.9403534808152,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",46,2312.8546255805195,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",47,2281.59671887277,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",48,2235.076121390546,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",49,2188.6257431278827,total_cost,0.95
+FAIR_PM1_TECH1,"Fair (oldest-down) dispatch, PM on (every 72.0h, dur 1.0h), 1 tech",50,2152.9406444080523,total_cost,0.95

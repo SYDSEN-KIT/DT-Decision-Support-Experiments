@@ -1,0 +1,9 @@
+# Tested with Python 3.11.9 and the versions given in brackets.
+streamlit>=1.30,<2.0   # (1.53.1)
+numpy>=1.24            # (1.26.4)
+pandas>=2.0            # (2.3.1)
+matplotlib>=3.7        # (3.10.3)
+scipy>=1.10            # (1.10.1)
+
+# Builds the Petri net graph shown in the app (no Graphviz install needed).
+graphviz>=0.20
